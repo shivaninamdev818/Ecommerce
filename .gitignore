@@ -1,0 +1,18 @@
+# Frontend
+frontend/node_modules/
+frontend/.env
+
+# Backend
+backend/node_modules/
+backend/.env
+
+# Admin
+admin/node_modules/
+admin/.env
+
+
+build/
+dist/
+.next/
+
+
